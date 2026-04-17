@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <declare-styleable name="MLandTextView">
+        <attr name="fontName" format="string" />
+        <attr name="underline" format="boolean" />
+    </declare-styleable>
+
+    <declare-styleable name="MaterialButton">
+        <attr name="color_accent" format="color" />
+        <attr name="text_color_primary" format="color" />
+        <attr name="text_color_secondary" format="color" />
+        <attr name="color_appbar" format="color" />
+        <attr name="color_navbar" format="color" />
+        <attr name="color_statusbar" format="color" />
+        <attr name="news_cardview_bg_color" format="color" />
+        <attr name="text_color_highlight" format="color" />
+        <attr name="text_color_vehicle_desc" format="color" />
+        <attr name="text_color_vehicle_list" format="color" />
+        <attr name="text_color_news_cardview" format="color" />
+        <attr name="list_bg_color" format="color" />
+        <attr name="list_bg_color_shade" format="color" />
+        <attr name="list_bg_color_premium" format="color" />
+        <attr name="list_bg_color_shade_premium" format="color" />
+        <attr name="list_bg_color_squad" format="color" />
+        <attr name="list_bg_color_shade_squad" format="color" />
+        <attr name="shimmer_background" format="color" />
+        <attr name="color_ripple" format="color" />
+        <attr name="color_tabs_shade" format="color" />
+    </declare-styleable>
+
+    <declare-styleable name="ColoredTextView">
+        <attr name="colorSpeed" format="dimension" />
+        <attr name="colorSpace" format="dimension" />
+    </declare-styleable>
+
+    <!-- FOR THEMES -->
+    <attr name="DefaultThemeAttr" format="reference" />
+    <attr name="MonetThemeAttr" format="reference" />
+    <attr name="LyftThemeAttr" format="reference" />
+    <attr name="AlmostBlackThemeAttr" format="reference" />
+    <attr name="BlackThemeAttr" format="reference" />
+    <attr name="ForestGreenThemeAttr" format="reference" />
+    <attr name="DarkishBlueThemeAttr" format="reference" />
+    <attr name="DarkRedThemeAttr" format="reference" />
+    <attr name="DullBlueThemeAttr" format="reference" />
+    <attr name="BarelyBlueThemeAttr" format="reference" />
+    <attr name="SlateGreyThemeAttr" format="reference" />
+    <attr name="ThunderTealThemeAttr" format="reference" />
+    <attr name="SpaceCadetThemeAttr" format="reference" />
+    <attr name="WTRAssistantThemeAttr" format="reference" />
+    <attr name="WTRBlueThemeAttr" format="reference" />
+    <attr name="HalloweenThemeAttr" format="reference" />
+    <attr name="ChristmasThemeAttr" format="reference" />
+    <attr name="NewYearsThemeAttr" format="reference" />
+    <attr name="EmeraldShadowsThemeAttr" format="reference" />
+    <attr name="WarThunderThemeAttr" format="reference" />
+    <attr name="NocturneThemeAttr" format="reference" />
+    <attr name="ElectricTideThemeAttr" format="reference" />
+    <attr name="VortexThemeAttr" format="reference" />
+    <attr name="StarGazeTwentyFourHrThemeAttr" format="reference" />
+    <attr name="RadarThemeAttr" format="reference" />
+    <attr name="WingsOfFuryThemeAttr" format="reference" />
+    <attr name="WhiteThemeAttr" format="reference" />
+
+    <!-- M3 Colors -->
+
+    <!-- Neutral colors -->
+    <attr name="colorNeutral6" format="reference|color" />
+    <attr name="dynamicNeutralVariant6" format="reference|color" />
+    <attr name="colorNeutral10" format="reference|color" />
+    <attr name="colorNeutral20" format="reference|color" />
+    <attr name="colorNeutral30" format="reference|color" />
+    <attr name="colorNeutral40" format="reference|color" />
+    <attr name="systemNeutral1_900" format="reference|color" />
+    <attr name="systemNeutral2_900" format="reference|color" />
+
+    <!-- Primary colors -->
+    <attr name="colorPrimary" format="reference|color" />
+    <attr name="colorPrimaryContainer" format="reference|color" />
+    <attr name="colorOnPrimaryContainer" format="reference|color" />
+    <attr name="colorPrimaryFixed" format="reference|color" />
+    <attr name="colorPrimaryFixedDim" format="reference|color" />
+
+    <!-- Secondary colors -->
+    <attr name="colorSecondary" format="reference|color" />
+    <attr name="colorSecondaryContainer" format="reference|color" />
+    <attr name="colorOnSecondaryContainer" format="reference|color" />
+    <attr name="colorSecondaryFixed" format="reference|color" />
+    <attr name="colorSecondaryFixedDim" format="reference|color" />
+
+    <!-- Tertiary colors -->
+    <attr name="colorTertiary" format="reference|color" />
+    <attr name="colorTertiaryContainer" format="reference|color" />
+    <attr name="colorOnTertiaryContainer" format="reference|color" />
+    <attr name="colorTertiaryFixed" format="reference|color" />
+    <attr name="colorTertiaryFixedDim" format="reference|color" />
+
+    <!-- Surface colors -->
+    <attr name="colorSurface" format="reference|color" />
+    <attr name="colorSurfaceContainer" format="reference|color" />
+    <attr name="colorSurfaceContainerLow" format="reference|color" />
+    <attr name="colorSurfaceContainerHigh" format="reference|color" />
+    <attr name="colorSurfaceBright" format="reference|color" />
+    <attr name="colorSurfaceDim" format="reference|color" />
+
+    <!-- Background -->
+    <attr name="colorBackground" format="reference|color" />
+
+    <!-- Border colors -->
+    <attr name="colorOutline" format="reference|color" />
+    <attr name="colorOutlineVariant" format="reference|color" />
+
+    <!-- Text colors -->
+    <attr name="colorOnPrimary" format="reference|color" />
+    <attr name="colorOnSecondary" format="reference|color" />
+    <attr name="colorOnTertiary" format="reference|color" />
+    <attr name="colorOnSurface" format="reference|color" />
+    <attr name="colorOnSurfaceVariant" format="reference|color" />
+    <attr name="colorInverseOnSurface" format="reference|color" />
+
+    <!-- System Accent 1 -->
+    <attr name="system_accent1_0" format="reference|color" />
+    <attr name="system_accent1_10" format="reference|color" />
+    <attr name="system_accent1_50" format="reference|color" />
+    <attr name="system_accent1_100" format="reference|color" />
+    <attr name="system_accent1_200" format="reference|color" />
+    <attr name="system_accent1_300" format="reference|color" />
+    <attr name="system_accent1_400" format="reference|color" />
+    <attr name="system_accent1_500" format="reference|color" />
+    <attr name="system_accent1_600" format="reference|color" />
+    <attr name="system_accent1_700" format="reference|color" />
+    <attr name="system_accent1_800" format="reference|color" />
+    <attr name="system_accent1_900" format="reference|color" />
+
+    <!-- System Accent 2 -->
+    <attr name="system_accent2_0" format="reference|color" />
+    <attr name="system_accent2_10" format="reference|color" />
+    <attr name="system_accent2_50" format="reference|color" />
+    <attr name="system_accent2_100" format="reference|color" />
+    <attr name="system_accent2_200" format="reference|color" />
+    <attr name="system_accent2_300" format="reference|color" />
+    <attr name="system_accent2_400" format="reference|color" />
+    <attr name="system_accent2_500" format="reference|color" />
+    <attr name="system_accent2_600" format="reference|color" />
+    <attr name="system_accent2_700" format="reference|color" />
+    <attr name="system_accent2_800" format="reference|color" />
+    <attr name="system_accent2_900" format="reference|color" />
+
+    <!-- System Accent 3 -->
+    <attr name="system_accent3_0" format="reference|color" />
+    <attr name="system_accent3_10" format="reference|color" />
+    <attr name="system_accent3_50" format="reference|color" />
+    <attr name="system_accent3_100" format="reference|color" />
+    <attr name="system_accent3_200" format="reference|color" />
+    <attr name="system_accent3_300" format="reference|color" />
+    <attr name="system_accent3_400" format="reference|color" />
+    <attr name="system_accent3_500" format="reference|color" />
+    <attr name="system_accent3_600" format="reference|color" />
+    <attr name="system_accent3_700" format="reference|color" />
+    <attr name="system_accent3_800" format="reference|color" />
+    <attr name="system_accent3_900" format="reference|color" />
+
+
+    <declare-styleable name="BottomFadedImageView">
+        <attr name="fadeHeight" format="dimension" />
+        <attr name="fadeStartColor" format="color" />
+        <attr name="fadeEndColor" format="color" />
+    </declare-styleable>
+
+    <declare-styleable name="CustomizableFluidGradient">
+        <attr name="animationType" format="enum">
+            <enum name="ROTATION" value="0" />
+            <enum name="ZOOM_ROTATION" value="1" />
+            <enum name="SKEW" value="2" />
+            <enum name="COLOR_CHANGE" value="3" />
+            <enum name="COLOR_PULSE" value="4" />
+            <enum name="SPLASH_COLOR_PULSE" value="5" />
+            <enum name="CHANGELOG_COLOR_PULSE" value="6" />
+            <enum name="RIPPLE" value="7" />
+            <enum name="LIQUID_RIPPLE" value="8" />
+            <enum name="RADAR_FLUID" value="9" />
+            <enum name="SINE_WAVE" value="10" />
+            <enum name="EXPERIMENTAL" value="11" />
+            <enum name="PULSING_WAVE_WITH_PARTICLES" value="12" />
+            <enum name="SHIMMERING_PIXELATED_WAVE" value="13" />
+            <enum name="WAVE_DISTORTION" value="14" />
+            <enum name="ADVANCED_WAVE_DISTORTION" value="15" />
+            <enum name="GLITCHY_WAVE_DISTORTION" value="16" />
+            <enum name="FAST_DYNAMIC_FLUID" value="17" />
+            <enum name="BUBBLE_GRADIENT" value="18" />
+            <enum name="SPARKLING_GRADIENT" value="19" />
+        </attr>
+    </declare-styleable>
+
+    <declare-styleable name="DynamicGradientImageView">
+
+        <!-- Alphas -->
+        <attr name="dg_glowAlpha" format="float" />
+        <attr name="dg_washAlpha" format="float" />
+        <attr name="dg_angleAlpha" format="float" />
+
+        <!-- Radial gradient -->
+        <attr name="dg_radialRadiusMultiplier" format="float" />
+        <attr name="dg_radialMidStop" format="float" />
+
+        <!-- Angle gradient direction (normalized 0–1) -->
+        <attr name="dg_angleEndX" format="float" />
+        <attr name="dg_angleEndY" format="float" />
+
+        <!-- Color blending -->
+        <attr name="dg_harmonizeRatio" format="float" />
+
+        <!-- Palette bias -->
+        <attr name="dg_preferVibrant" format="boolean" />
+
+        <!-- Noise -->
+        <attr name="dg_enableNoise" format="boolean" />
+        <attr name="dg_noiseSize" format="integer" />
+        <attr name="dg_noiseMinAlpha" format="integer" />
+        <attr name="dg_noiseMaxAlpha" format="integer" />
+        <attr name="dg_roundBottomCorners" format="boolean" />
+        <attr name="dg_bottomCornerRadius" format="dimension" />
+
+    </declare-styleable>
+
+
+</resources>

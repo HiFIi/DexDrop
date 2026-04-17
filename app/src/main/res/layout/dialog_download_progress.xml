@@ -1,0 +1,73 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:customfontdemo="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?android:attr/windowBackground"
+    android:clipToPadding="false"
+    android:orientation="vertical"
+    android:padding="@dimen/twenty_four_dp">
+
+    <io.hifii.dexdrop.ui.views.HeaderTextView
+        android:id="@+id/progress_title"
+        style="?attr/textAppearanceHeadline5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/eight_dp"
+        android:layout_marginBottom="@dimen/four_dp"
+        android:hyphenationFrequency="normal"
+        android:letterSpacing="-0.030"
+        android:lineSpacingExtra="@dimen/two_dp"
+        android:text="Downloading update..."
+        android:textAlignment="viewStart"
+        android:textColor="@color/off_white"
+        android:textSize="@dimen/twenty_two_sp"
+        customfontdemo:fontName="Google_Sans_Text-700-100_0-0_0.ttf" />
+
+    <com.google.android.material.progressindicator.LinearProgressIndicator
+        android:id="@+id/download_progress"
+        style="@style/Widget.Material3.LinearProgressIndicator"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/eight_dp"
+        android:layout_marginTop="@dimen/sixteen_dp"
+        android:elevation="@dimen/zero"
+        android:max="100"
+        android:progress="00"
+        android:translationZ="@dimen/zero"
+        app:indicatorColor="@color/google_blue"
+        app:indicatorTrackGapSize="@dimen/two_dp"
+        app:trackColor="@color/white"
+        app:trackCornerRadius="@dimen/twenty_four_dp"
+        app:trackInnerCornerRadius="@dimen/twenty_four_dp"
+        app:trackStopIndicatorSize="@dimen/eight_dp"
+        app:trackThickness="@dimen/six_dp" />
+
+    <io.hifii.dexdrop.ui.views.HeaderTextView
+        android:id="@+id/percentage"
+        style="?attr/textAppearanceHeadline5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:layout_marginTop="@dimen/eight_dp"
+        android:layout_marginBottom="@dimen/negative_eight_dp"
+        android:hyphenationFrequency="normal"
+        android:letterSpacing="-0.030"
+        android:lineSpacingExtra="@dimen/two_dp"
+        android:text="0%"
+        android:textColor="@color/off_white"
+        android:textSize="@dimen/text__thirteen_sp"
+        customfontdemo:fontName="Google_Sans_Text-700-100_0-0_0.ttf" />
+
+    <io.hifii.dexdrop.ui.views.HeaderTextView
+        android:id="@+id/progress_eta"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:hyphenationFrequency="normal"
+        android:letterSpacing="-0.030"
+        android:lineSpacingExtra="@dimen/two_dp"
+        android:text="Estimated time remaining: --:--"
+        android:textColor="@color/white_50"
+        android:textSize="@dimen/text__fifteen_sp"
+        customfontdemo:fontName="Google_Sans_Text-700-100_0-0_0.ttf" />
+
+</LinearLayout>

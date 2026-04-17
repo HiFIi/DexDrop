@@ -1,0 +1,148 @@
+plugins {
+    id 'com.android.application'
+}
+
+
+import com.android.build.api.variant.FilterConfiguration
+
+import java.text.SimpleDateFormat
+
+// -------------------- GIT + BUILD INFO --------------------
+def gitCommitHash = 'git rev-parse --short HEAD'.execute().text.trim()
+def gitTag = 'git describe --tags'.execute().text.trim()
+
+static def getDate() {
+    return new SimpleDateFormat("MM-dd-yyyy_HHmm").format(new Date())
+}
+
+// -------------------- GRADLE PERFORMANCE --------------------
+def cpuCount = System.getProperty("org.gradle.internal.cpuCount")?.toInteger()
+        ?: Runtime.getRuntime().availableProcessors() * 2
+gradle.startParameter.maxWorkerCount = cpuCount
+println "DexDrop Gradle workers: $cpuCount"
+
+android {
+
+    namespace 'io.hifii.dexdrop'
+    compileSdk 37
+
+    defaultConfig {
+        applicationId "io.hifii.dexdrop"
+        minSdk 35
+        targetSdk 37
+
+        versionCode 1
+        versionName "2026.1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        // -------------------- BUILD INFO --------------------
+        buildConfigField "String", "GIT_COMMIT_HASH", "\"${gitCommitHash}\""
+        buildConfigField "String", "GIT_TAG", "\"${gitTag}\""
+        buildConfigField "String", "BUILD_TIME", "\"${getDate()}\""
+    }
+
+    flavorDimensions "app"
+    productFlavors {
+        dexdrop {
+            dimension "app"
+            applicationIdSuffix ".main"
+            versionName "2026.1.0"
+        }
+        aurora {
+            dimension "app"
+            applicationIdSuffix ".aurora"
+            versionName "4.3.5"
+        }
+        breezy {
+            dimension "app"
+            applicationIdSuffix ".breezy"
+            versionName "1.2.0"
+        }
+    }
+
+    // -------------------- BUILD TYPES --------------------
+    buildTypes {
+
+        release {
+            minifyEnabled true
+            shrinkResources true
+            debuggable false
+
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'),
+                    'proguard-rules.pro'
+        }
+
+        debug {
+            minifyEnabled false
+            //noinspection NotShrinkingResources
+            shrinkResources false
+            debuggable true
+
+            buildConfigField "String", "BUILD_TYPE", "\"debug\""
+        }
+    }
+
+    // -------------------- COMPILE OPTIONS --------------------
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+        encoding 'utf-8'
+        coreLibraryDesugaringEnabled true
+    }
+
+    tasks.withType(JavaCompile).configureEach {
+        options.encoding = 'UTF-8'
+    }
+
+    // -------------------- FEATURES --------------------
+    buildFeatures {
+        viewBinding true
+        buildConfig true
+        dataBinding false
+        compose false
+    }
+
+    // -------------------- PACKAGING CLEANUP --------------------
+    packaging {
+        resources {
+            excludes += [
+                    'META-INF/DEPENDENCIES',
+                    'META-INF/LICENSE',
+                    'META-INF/LICENSE.txt',
+                    'META-INF/NOTICE',
+                    'META-INF/NOTICE.txt'
+            ]
+        }
+    }
+}
+
+// -------------------- APK NAMING (DexDrop style) --------------------
+androidComponents {
+    onVariants(selector().all()) { variant ->
+        variant.outputs.each { output ->
+
+            def splitType = output.filters.find {
+                it.filterType == FilterConfiguration.FilterType.ABI
+            }?.identifier
+
+            def suffix = (splitType == null) ? "-universal" : "-${splitType}"
+
+            output.outputFileName.set(
+                    "DexDrop-${getDate()}${suffix}-${variant.name}.apk"
+            )
+        }
+    }
+}
+
+dependencies {
+    implementation libs.activity.ktx
+    implementation libs.appcompat
+    implementation libs.constraintlayout
+    implementation libs.material
+    implementation libs.work.runtime
+    testImplementation libs.junit
+    androidTestImplementation libs.espresso.core
+    androidTestImplementation libs.ext.junit
+    coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.1.5'
+}

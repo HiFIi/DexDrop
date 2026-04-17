@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Aurora",
+    "versionCode": 0,
+    "versionName": "0.0.0",
+    "apkUrl": "",
+    "changelog": ""
+  },
+  {
+    "name": "Breezy",
+    "versionCode": 0,
+    "versionName": "0.0.0",
+    "apkUrl": "",
+    "changelog": ""
+  },
+  {
+    "name": "DexDrop",
+    "versionCode": 1,
+    "versionName": "2026.1.0",
+    "apkUrl": "https://github.com/hifii/DexDrop/releases/download/v2026.1.0/DexDrop-v2026.1.0.apk",
+    "changelog": "Initial stable release."
+  }
+]

@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name"> DexDrop. </string>
+
+    <!-- Changelog dialog elements -->
+    <string name="changelog_dialog_update">Update</string>
+    <string name="changelog_dialog_later">Later</string>
+    <string name="changelog_dialog_whats_new_title">What\'s New in ThunderDex</string>
+    <string name="changelog_dialog_loading_changelog">Loading changelog...</string>
+    <string name="changelog_dialog_visual_example_for_version" translatable="false">Version vX.Y.Z</string>
+
+    <!-- Main Activity -->
+    <string name="fab_create_build">Create Build</string>
+    <string name="main_header_dexdrop">DexDrop</string>
+    <string name="main_queue_label">Build Queue</string>
+    <string name="main_live_title">Live Build</string>
+    <string name="main_status_idle">IDLE</string>
+    <string name="main_status_waiting">Waiting for build...</string>
+
+    <string name="main_ready_to_build">Ready to Build</string>
+    <string name="main_no_active_build">No active build process</string>
+    <string name="main_btn_build_local">Build Local</string>
+    <string name="main_btn_drop_github">Drop to GitHub</string>
+    <string name="main_label_shared_artifacts">Shared Artifacts</string>
+    <string name="main_desc_add_project">Add new project</string>
+
+    <string name="main_new_build_detected">New Build Detected!</string>
+    <string name="main_version_available">Version %s is now available.</string>
+    <string name="main_btn_download_now">Download Now</string>
+    <string name="main_label_available_drops">Available Drops</string>
+</resources>

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Universal dimensions - Minor adjustments to common values for M3 consistency [7] -->
+    <!-- Negative values -->
+    <dimen name="negative_two_dp">-2dp</dimen>
+    <dimen name="negative_four_dp">-4dp</dimen>
+    <dimen name="negative_eight_dp">-8dp</dimen>
+    <dimen name="negative_twelve_dp">-12dp</dimen>
+    <dimen name="negative_sixteen_dp">-16dp
+    </dimen> <!-- Changed from -4.0dp to -16dp for consistency -->
+    <dimen name="negative_twenty_dp">-20dp</dimen>
+    <dimen name="negative_twenty_four_dp">-24dp</dimen>
+    <dimen name="negative_thirty_dp">-30dp</dimen>
+    <dimen name="negative_thirty_six_dp">-36dp</dimen>
+    <dimen name="negative_fifty_four_dp">-54dp</dimen>
+    <dimen name="negative_sixty_four_dp">-64dp</dimen>
+    <dimen name="negative_eighty_dp">-80dp</dimen>
+    <dimen name="negative_one_hundred_ten_dp">-110dp</dimen>
+    <dimen name="negative_one_hundred_twenty_five_dp">-125dp</dimen>
+
+    <!-- Zero values -->
+    <dimen name="zero">0dp</dimen>
+    <dimen name="zero_dip">0dp</dimen>
+
+    <!-- Small values -->
+    <dimen name="zero_point_five_dp">0.5dp</dimen>
+    <dimen name="zero_point_seven_five_dp">0.75dp</dimen>
+    <dimen name="one_dp">1dp</dimen>
+    <dimen name="one_point_five_dp">1.5dp</dimen>
+    <dimen name="one_point_eight_five_dp">1.85dp</dimen>
+    <dimen name="two_dp">2dp</dimen>
+    <dimen name="three_dp">3dp</dimen>
+    <dimen name="four_dp">4dp</dimen>
+    <dimen name="six_dp">6dp</dimen>
+    <dimen name="eight_dp">8dp</dimen>
+    <dimen name="ten_dp">10dp</dimen>
+
+    <!-- Text size values - Aligned with M3 type scale [2, 13, 19] -->
+    <dimen name="twelve_sp">12sp</dimen>
+    <dimen name="text__thirteen_sp">13sp</dimen>
+    <dimen name="text__thirteen_point_fifty_sp">14sp</dimen> <!-- Rounded for common M3 sizes -->
+    <dimen name="text__thirteen_point_seventy_five_sp">14sp
+    </dimen> <!-- Rounded for common M3 sizes -->
+    <dimen name="text__fourteen_sp">14sp</dimen>
+    <dimen name="text__fourteen_point_fifty_sp">14sp</dimen> <!-- Rounded for common M3 sizes -->
+    <dimen name="text__fourteen_point_seventy_five_sp">15sp
+    </dimen> <!-- Rounded for common M3 sizes -->
+    <dimen name="fifteen_sp">15sp</dimen>
+    <dimen name="text__fifteen_sp">15sp</dimen>
+    <dimen name="text__fifteen_point_five_sp">16sp</dimen> <!-- Rounded for common M3 sizes -->
+    <dimen name="text__fifteen_point_seventy_five_sp">16sp
+    </dimen> <!-- Rounded for common M3 sizes -->
+    <dimen name="text__sixteen_sp">16sp</dimen>
+    <dimen name="text__seventeen_sp">17sp</dimen>
+    <dimen name="text__eighteen_sp">18sp</dimen>
+    <dimen name="text__nineteen_sp">19sp</dimen>
+    <dimen name="text__twenty_sp">20sp</dimen>
+    <dimen name="text__thirty_sp">30sp</dimen>
+    <dimen name="text__thirty_four_sp">34sp</dimen>
+    <dimen name="text__thirty_six_sp">36sp</dimen>
+    <dimen name="text__forty_sp">40sp</dimen>
+    <dimen name="twenty_sp_text">20sp</dimen>
+    <dimen name="text__twenty_one_point_five_sp">22sp</dimen> <!-- Rounded for common M3 sizes -->
+    <dimen name="twenty_two_sp">22sp</dimen>
+    <dimen name="twenty_four_sp">24sp</dimen>
+    <dimen name="twenty_six_sp">26sp</dimen>
+    <dimen name="twenty_eight_sp">28sp</dimen>
+    <dimen name="fifty_sp">50sp</dimen>
+    <dimen name="seventy_four_sp">74sp</dimen>
+    <dimen name="eighty_four_sp">84sp</dimen>
+
+    <!-- dp values - Multiples of 4dp preferred for M3 spacing [7] -->
+    <dimen name="twelve_dp">12dp</dimen>
+    <dimen name="fourteen_dp">14dp</dimen>
+    <dimen name="sixteen_dp">16dp</dimen>
+    <dimen name="seventeen_dp">17dp</dimen>
+    <dimen name="eighteen_dp">18dp</dimen>
+    <dimen name="twenty_dp">20dp</dimen>
+    <dimen name="twenty_two_dp">22dp</dimen>
+    <dimen name="twenty_four_dp">24dp</dimen>
+    <dimen name="twenty_seven_dp">28dp</dimen> <!-- Rounded to nearest 4dp multiple -->
+    <dimen name="twenty_eight_dp">28dp</dimen>
+    <dimen name="thirty_dp">30dp</dimen>
+    <dimen name="thirty_two_dp">32dp</dimen>
+    <dimen name="thirty_six_dp">36dp</dimen>
+    <dimen name="forty_dp">40dp</dimen>
+    <dimen name="forty_two_dp">42dp</dimen>
+    <dimen name="forty_four_dp">44dp</dimen>
+    <dimen name="forty_six_dp">46dp</dimen>
+    <dimen name="forty_eight_dp">48dp</dimen>
+    <dimen name="fifty_dp">50dp</dimen>
+    <dimen name="fifty_four_dp">54dp</dimen>
+    <dimen name="fifty_six_dp">56dp</dimen>
+    <dimen name="sixty_dp">60dp</dimen>
+    <dimen name="sixty_four_dp">64dp</dimen>
+    <dimen name="sixty_five_dp">64dp</dimen> <!-- Rounded to nearest 4dp multiple -->
+    <dimen name="seventy_two_dp">72dp</dimen>
+    <dimen name="eighty_dp">80dp</dimen>
+    <dimen name="eighty_four_dp">84dp</dimen>
+    <dimen name="eighty_five_dp">84dp</dimen> <!-- Rounded to nearest 4dp multiple -->
+    <dimen name="eighty_eight_dp">88dp</dimen>
+    <dimen name="ninety_dp">90dp</dimen>
+    <dimen name="one_hundred_dp">100dp</dimen>
+    <dimen name="one_hundred_five_dp">104dp</dimen> <!-- Rounded to nearest 4dp multiple -->
+    <dimen name="one_hundred_ten_dp">110dp</dimen>
+    <dimen name="one_hundred_fifteen_dp">116dp</dimen> <!-- Rounded to nearest 4dp multiple -->
+    <dimen name="one_hundred_twenty_dp">120dp</dimen>
+    <dimen name="one_hundred_twenty_five_dp">124dp</dimen> <!-- Rounded to nearest 4dp multiple -->
+    <dimen name="one_hundred_thirty_dp">130dp</dimen>
+    <dimen name="one_hundred_forty_dp">140dp</dimen>
+    <dimen name="one_hundred_fifty_dp">150dp</dimen>
+    <dimen name="one_hundred_sixty_dp">160dp</dimen>
+    <dimen name="one_hundred_eighty_dp">180dp</dimen>
+    <dimen name="two_hundred_dp">200dp</dimen>
+    <dimen name="two_hundred_fifteen_dp">216dp</dimen> <!-- Rounded to nearest 4dp multiple -->
+    <dimen name="two_hundred_thirty_dp">230dp</dimen>
+    <dimen name="two_hundred_forty_dp">230dp</dimen>
+</resources>
