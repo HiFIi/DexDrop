@@ -32,7 +32,7 @@ android {
         targetSdk 37
 
         versionCode 1
-        versionName "2026.1.0"
+        versionName "B.1.2026.1.0"
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
 
@@ -47,7 +47,7 @@ android {
         dexdrop {
             dimension "app"
             applicationIdSuffix ".main"
-            versionName "2026.1.0"
+            versionName "B.1.2026.1.0"
         }
         aurora {
             dimension "app"
@@ -144,5 +144,6 @@ dependencies {
     testImplementation libs.junit
     androidTestImplementation libs.espresso.core
     androidTestImplementation libs.ext.junit
+    //noinspection UseTomlInstead
     coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.1.5'
 }

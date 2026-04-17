@@ -1,0 +1,38 @@
+# ===============================================================
+#  R8 / PROGUARD OPTIMIZATION (Optimized for AGP 9.1 FullMode)
+# ===============================================================
+
+# 1. Enable aggressive optimizations
+-optimizationpasses 5
+-allowaccessmodification
+-mergeinterfacesaggressively
+
+# 2. Gson - Only keep what's necessary for reflection
+-keepattributes Signature, EnclosingMethod, AnnotationDefault
+-keep class com.google.gson.reflect.TypeToken { *; }
+-keep class * extends com.google.gson.TypeAdapter
+# Keep your Data Models! (Replace with your actual package)
+-keep class io.hifii.wiki.models.** { *; }
+
+
+# 4. Glide / Fresco
+-keep public class * extends com.bumptech.glide.module.AppGlideModule
+-keep class com.facebook.fresco.** { *; }
+# -keep class com.facebook.imagepipeline.** { *; }
+
+# 5. Native methods (Standard)
+-keepclasseswithmembernames class * {
+    native <methods>;
+}
+
+# 6. Keep Enums (Standard)
+-keepclassmembers enum * {
+    public static **[] values();
+    public static ** valueOf(java.lang.String);
+}
+
+-assumenosideeffects class android.util.Log {
+    public static *** d(...);
+    public static *** v(...);
+    public static *** i(...);
+}
